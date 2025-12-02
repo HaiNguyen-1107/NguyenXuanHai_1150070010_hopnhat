@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Truyền Cười</string>
+    <string name="welcome_title">TRUYỆN CƯỜI</string>
+
+    <string name="category_title">Danh sách chủ đề</string>
+    <string name="stories_title">Danh sách truyện</string>
+    <string name="story_content_title">Nội dung truyện</string>
+    <string name="start_button">Bắt đầu</string> <!-- THÊM DÒNG NÀY -->
+</resources>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".CustomButtonActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AndroidButtonSelectorAndShape"
+        android:gravity="center"
+        android:background="#673AB7"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Selectors" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_color"
+                android:text="COLORED SELECTOR"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/selector_color_disabled"
+                android:enabled="false"
+                android:text="COLOR SELECTOR DISABLED"
+                android:textColor="#000000" />
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:drawableTop="@drawable/ic_face_happy"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:background="@drawable/selector_color"
+                android:text="TEXT SELECTOR"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shapes+Selectors" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/shape_round"
+                android:text="ROUND SHAPE"
+                android:textColor="#000000" />
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/shape_gradient"
+                android:text="SHAPE WITH GRADIENT"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/shape_selector"
+                android:text="SELECTOR SHAPE"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:drawableStart="@drawable/ic_glasses"
+                android:drawableEnd="@drawable/ic_glasses"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:background="@drawable/selector_color_disabled"
+                android:text="TEXT SELECTOR"
+                android:textColor="#000000"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
